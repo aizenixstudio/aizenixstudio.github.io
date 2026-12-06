@@ -180,3 +180,4 @@ details .button{margin-top:18px}
  .phone.front{transform:translateX(-14%) rotate(-4deg)}
  .nm-hero .phone.front{transform:none}
 }
+[hidden]{display:none!important}
