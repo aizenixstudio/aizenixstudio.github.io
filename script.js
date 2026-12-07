@@ -3,6 +3,9 @@ const CONFIG = {
   email: "aizenixstudio@gmail.com",   // contoh: "hello@contoh.com"  → butang "Hubungi kami" akan muncul
   apk: "https://github.com/aizenixstudio/aizenixstudio.github.io/releases/latest/download/NikahMate.apk",     // pautan muat turun APK NikahMate (contoh: pautan GitHub Release)
   web: "https://nikahmate-e0e0f.web.app",
+  tiktok: "https://www.tiktok.com/@nikahmate",
+  instagram: "https://www.instagram.com/aizenixstudio",   // contoh: "https://www.instagram.com/namakau"
+  threads: "https://www.threads.com/@aizenixstudio",     // contoh: "https://www.threads.com/@namakau"
   privacy: "https://znewan5-gif.github.io/nikahmate-legal/privacy.html",
   deleteAcct: "https://znewan5-gif.github.io/nikahmate-legal/delete-account.html"
 };

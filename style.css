@@ -78,7 +78,7 @@ nav a:hover{color:#fff}
 .project h3{font-size:clamp(34px,4.6vw,52px);font-weight:800;margin-bottom:14px}
 .project p{color:#bdcbe3;font-size:17px}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
-.tags span{font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 13px;color:#dbe6fa}
+.tags>span{font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 13px;color:#dbe6fa}
 .project .actions{margin-top:26px}
 .idea{text-align:left}
 /* approach */
@@ -111,7 +111,7 @@ footer a.top{letter-spacing:.14em;font-size:11px;color:#cfdcf2}
 .nm-hero h1{font-size:clamp(44px,7vw,80px);font-weight:800}
 .nm-hero .lead{margin-top:18px}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}
-.badges span{font-size:12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 13px;color:#dbe6fa}
+.badges>span{font-size:12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 13px;color:#dbe6fa}
 .nm-hero .visual{min-height:0}
 .nm-hero .phone.front{transform:none}
 .back-link{display:inline-block;color:#9db4d9;font-size:14px;margin-bottom:22px}
@@ -182,3 +182,4 @@ details .button{margin-top:18px}
 }
 [hidden]{display:none!important}
 .social{margin-top:18px}.social a{color:#9fc0ff;border-bottom:1px solid #4a6fb5;padding-bottom:2px}footer a.soc{color:#cfdcf2}
+.social{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}.sbtn{display:inline-flex;align-items:center;font-size:13px;font-weight:600;letter-spacing:.04em;color:#dbe6fa;border:1px solid rgba(159,192,255,.45);border-radius:999px;padding:9px 18px;transition:.2s}.sbtn:hover{background:#2f6bff;border-color:#2f6bff;color:#fff}.fsoc{display:flex;gap:8px}.fsoc .sbtn{padding:6px 14px;font-size:12px}.links .sbtn{color:#2f6bff;border-color:#9fc0ff;margin-left:8px}
