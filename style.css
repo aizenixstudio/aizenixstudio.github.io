@@ -206,3 +206,10 @@ details .button{margin-top:18px}
 .blogcard p{color:var(--muted);max-width:560px}
 .blogcard .button{flex:none}
 @media(max-width:720px){.blogcard{flex-direction:column;align-items:flex-start;padding:26px 22px}}
+.postlist{display:grid;gap:18px}
+.postcard{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 30px;transition:.2s}
+.postcard:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 10px 40px rgba(11,27,51,.08)}
+.postcard small{font-size:13px;color:var(--muted)}
+.postcard h2{font-size:clamp(22px,3vw,28px);font-weight:800;color:var(--navy);margin:6px 0 8px}
+.postcard p{color:var(--muted)}
+.postcard span{display:inline-block;margin-top:12px;color:var(--blue);font-weight:600}
